@@ -1,9 +1,9 @@
 {
   "name": "Simone",
-  "status": "Coming Soon",
-  "order": 22,
+  "status": "Available",
+  "order": 21.7,
   "price": "$850",
-  "description": "Made with 100% Brazilian Virgin Remy human hair, she features deep espresso roots and a rich dark chocolate brown base that carries through the ends. Fine toasted caramel highlights are woven through the back and sides, adding warmth and dimension. Two bold honey blonde pieces frame the face, creating the strongest contrast against the deep brunette.\n\nAll photos are taken in natural lighting. She arrives professionally colored and styled. Care for her as you would your natural hair and touch her up after unboxing if needed.\n\nAll sales are final.",
+  "description": "Made with 100% Brazilian Remy human hair and individually custom-colored by Mia Kelly, she features deep espresso roots that seamlessly blend into a rich chocolate brunette with soft chestnut undertones. Delicate ribbons of toasted caramel are woven throughout her mid-lengths and ends, creating beautiful dimension while maintaining her rich brunette base.\n\nHer most striking feature is the bold honey blonde money piece framing both sides of her face, creating a dramatic contrast against her darker roots. The back remains predominantly brunette with finely blended caramel highlights, adding subtle brightness, depth, and movement.\n\nRich, sophisticated, and effortlessly glamorous, she is the ultimate brunette bombshell with a statement blonde face frame.",
   "lace": "13*4",
   "length": "26",
   "density": "200",
@@ -14,5 +14,35 @@
     "Adjustable drawstring/removable band/silicone padding /3 combs ",
     "Natural Hairline",
     "Professionally colored by Mia Kelly stylist of 17 Years "
+  ],
+  "images": [
+    {
+      "src": "/images/products/4552966338c006c2a39f8dda.jpg",
+      "label": "Front"
+    },
+    {
+      "src": "/images/products/369f5dc3808c470a015ace54.jpg",
+      "label": "Front"
+    },
+    {
+      "src": "/images/products/7808b24f1a6c54c6109d170c.jpg",
+      "label": "Front"
+    },
+    {
+      "src": "/images/products/794f00368db3b7611712cc41.jpg",
+      "label": "SIde"
+    },
+    {
+      "src": "/images/products/7b5f4be49c91500cbfbc2803.jpg",
+      "label": "Front"
+    },
+    {
+      "src": "/images/products/ef6e40e2998c492a9c5e9b19.jpg",
+      "label": "Cap"
+    },
+    {
+      "src": "/images/products/0ad69109a9866f3a58337d13.jpg",
+      "label": "Wear & Go"
+    }
   ]
 }
