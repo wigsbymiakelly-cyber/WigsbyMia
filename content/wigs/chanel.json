@@ -1,6 +1,6 @@
 {
   "name": "Chanel",
-  "status": "Coming Soon",
+  "status": "Available",
   "order": 6,
   "price": "$850",
   "description": "Made with 100% Brazilian Virgin Remy human hair, she features deep espresso roots that softly blend into a warm chestnut brunette. Fine ribbons of toasted caramel run through the lengths, with brighter pieces around the face. Deeper brown peeks through the caramel, giving her a rich, dimensional blend with a soft transition from root to tip.\n\nAll photos are taken in natural lighting. She arrives professionally colored and styled. Care for her as you would your natural hair and touch up the style after unboxing if needed.\n\nAll sales are final",
@@ -15,5 +15,27 @@
     "Glueless /ready to wear ",
     "Natural lighting ",
     "Professionally Colored by Mia Kelly 17 Years of Experience "
+  ],
+  "images": [
+    {
+      "src": "/images/products/e59617fd2bc13453e9e55738.jpg",
+      "label": "Front"
+    },
+    {
+      "src": "/images/products/5076d9668389cda9a9131006.jpg",
+      "label": "Back"
+    },
+    {
+      "src": "/images/products/055faa7b576f26ac8e7f8891.jpg",
+      "label": "Side"
+    },
+    {
+      "src": "/images/products/6590a7f0e183b0e78bfa79ae.jpg",
+      "label": "Cap"
+    },
+    {
+      "src": "/images/products/2721b72e73924e9d87e45f33.jpg",
+      "label": "Wear & Go"
+    }
   ]
 }
