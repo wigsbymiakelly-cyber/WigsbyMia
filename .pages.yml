@@ -14,8 +14,10 @@ content:
     view:
       primary: name
       fields: [name, status, price, order]
-      sort: order
-      order: asc
+      sort: [order]
+      default:
+        sort: order
+        order: asc
     fields:
       - name: name
         label: Wig name
