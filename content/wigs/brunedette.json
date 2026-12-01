@@ -3,7 +3,7 @@
   "status": "Coming Soon",
   "order": 4,
   "price": "$850",
-  "description": "coming soon",
+  "description": "\nMade with 100% Brazilian Remy human hair and individually custom-colored by Mia Kelly, she features deep espresso roots that seamlessly melt into a luxurious amber balayage. Rich toasted caramel, warm honey, and subtle copper undertones cascade throughout her mid-lengths and ends. Striking amber face-framing highlights illuminate the front, while deeper chocolate brunette tones throughout the interior create beautiful contrast and dimension.\nHer brighter ends deliver a beautiful sun-kissed finish without sacrificing her rich brunette depth.",
   "lace": "13*4",
   "length": "26",
   "density": "200",
@@ -14,5 +14,31 @@
     "Adjustable drawstring/ removable band / 3 combs /silicone padding ",
     "Natural lighting",
     "Professionally Colored by Mia Kelly stylist of 17 years "
+  ],
+  "images": [
+    {
+      "src": "/images/products/5195ac870cf7966990cc7e66.jpg",
+      "label": "Front"
+    },
+    {
+      "src": "/images/products/a16c8ee177822271e5ba6e5f.jpg",
+      "label": "Front"
+    },
+    {
+      "src": "/images/products/bcc36eeaf80eaf72a9f71aa3.jpg",
+      "label": "Side"
+    },
+    {
+      "src": "/images/products/82f27d2180c53a43f069f622.jpg",
+      "label": "Back"
+    },
+    {
+      "src": "/images/products/66cb0858e60c686af3b53875.jpg",
+      "label": "Cap"
+    },
+    {
+      "src": "/images/products/66623bef63a30daf320dbb22.jpg",
+      "label": "Wear & Go"
+    }
   ]
 }
