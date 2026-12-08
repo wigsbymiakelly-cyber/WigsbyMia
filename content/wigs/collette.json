@@ -3,7 +3,7 @@
   "status": "Coming Soon",
   "order": 8,
   "price": "$850",
-  "description": "Made with 100% Brazilian Virgin Remy human hair, she features a deep espresso root that melts into a soft, neutral brunette through the mid-lengths. The color gradually brightens into creamy beige blonde through the lower lengths. Pale blonde highlights start right at the hairline, framing both sides of the face and standing out against the darker crown.\n\nAll photos are taken in natural lighting. She arrives professionally colored and styled. Care for her as you would your natural hair and touch her up after unboxing if needed.\n\nAll sales are final.",
+  "description": "Add a layered haircut with face-framing pieces for $65.\n\nA level 6 brunette root blends seamlessly into a creamy, natural blonde, custom-colored by Mia Kelly.\n\nAll wigs are made with 100% Brazilian virgin Remy human hair and photographed in natural lighting. Mia uses Schwarzkopf IGORA ROYAL hair color, Redken toners, and Kenra Professional haircare and styling products. She personally inspects every wig throughout coloring, washing, and styling.\n\nYour wig arrives professionally colored and styled. Shipping may affect the finished look, so light restyling may be needed after unboxing. You can care for and style her like your natural hair. Washing and care instructions are included with purchase.\n\nAll sales are final.",
   "lace": "13*4",
   "length": "26",
   "density": "200%",
@@ -15,5 +15,31 @@
     "Adjustable Drawstring/ 3 combs /removable band/ silicone padding",
     "Natural Hairline ",
     "Professionally Colored by Mia Kelly 17 years of Experience "
+  ],
+  "images": [
+    {
+      "src": "/images/products/1a54c77a5b6c27d523919db3.jpg",
+      "label": "Front"
+    },
+    {
+      "src": "/images/products/e8d91e571dec0626d0c40eb9.jpg",
+      "label": "Front"
+    },
+    {
+      "src": "/images/products/d6589efcaeb0ea6b44008f23.jpg",
+      "label": "Side"
+    },
+    {
+      "src": "/images/products/4e82a0ca48594c4c048ce0dc.jpg",
+      "label": "Back"
+    },
+    {
+      "src": "/images/products/66cb0858e60c686af3b53875.jpg",
+      "label": "Cap"
+    },
+    {
+      "src": "/images/products/61730c628d1ad3ad42945092.jpg",
+      "label": "Wear & Go"
+    }
   ]
 }
