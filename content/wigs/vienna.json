@@ -14,5 +14,31 @@
     "Adjustable drawstring/removable band/silicone padding/4 combs/",
     "Natural Hairline",
     "Professionally Colored By Mia Kelly 17 years Experience "
+  ],
+  "images": [
+    {
+      "src": "/images/products/a46c6621e4d72dcf91dc5701.jpg",
+      "label": "Front"
+    },
+    {
+      "src": "/images/products/a75bf9e9b1bdb27cec206138.jpg",
+      "label": "Front"
+    },
+    {
+      "src": "/images/products/186ae518213c20fc508ad031.jpg",
+      "label": "Side"
+    },
+    {
+      "src": "/images/products/0f5477cc1b2e2d261ee5cd50.jpg",
+      "label": "Back"
+    },
+    {
+      "src": "/images/products/85a7df0f74b4cc7ab440f3f8.jpg",
+      "label": "Cap"
+    },
+    {
+      "src": "/images/products/a1b16592ea33d1720e112240.jpg",
+      "label": "Wear & Go"
+    }
   ]
 }
