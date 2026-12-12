@@ -1,17 +1,31 @@
 {
-  "name": "Magro ( Transparent Euro",
+  "name": "Heaven i",
   "status": "Coming Soon",
   "order": 13,
   "price": "950",
-  "description": "Optional Add-On: Layering & Haircut — $65\n\n European hair ",
+  "originalPrice": "Heaven PRE ORDER 22-30 inches ",
+  "description": "22 inches 1000\n24inches 1050\n26inches 1100\n28inches 1150\n\nThe photo below is exactly how the wig looks shown in natural lighting ",
   "lace": "13*4",
-  "length": "26 inches",
+  "length": "22-28inches ",
   "density": "200%",
-  "capSize": "21.5",
+  "capSize": "customized ",
   "features": [
-    "Diamond Transparent lace, single knots ",
     "adjustable drawstring, adjustable straps, removable band 4 combs ",
     "Natural Hairline",
     "Custom Colored by Mia Kelly 17 years of experience "
+  ],
+  "images": [
+    {
+      "src": "/images/products/9c0b03db36c999d3827489be.jpg",
+      "label": "Front"
+    },
+    {
+      "src": "/images/products/84ad342ee3ddfca76079b404.jpg",
+      "label": "Back"
+    },
+    {
+      "src": "/images/products/3c6bb67a32bbdac3dc055c91.jpg",
+      "label": "Back"
+    }
   ]
 }
