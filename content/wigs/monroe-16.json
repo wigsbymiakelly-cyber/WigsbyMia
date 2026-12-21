@@ -1,19 +1,45 @@
 {
-  "name": "Monroe (16)",
-  "status": "Coming Soon",
+  "name": "Marylin  ( Russian European Hair)",
+  "status": "Available",
   "order": 15,
   "price": "$850",
-  "description": "Optional Add-On: Layering & Haircut — $65\n\nMade with 100% Brazilian Virgin Remy human hair, this one-of-a-kind wig features a Level 8 beige-blonde balayage. A soft brunette root blends into a light brown base with fine sandy blonde highlights throughout. Brighter, creamy blonde pieces frame the face, giving her a neutral bronde finish with a touch of warmth. She’s styled sleek and straight with a center part.\n\nAll photos are taken in natural lighting.\n\nYou can care for and style her just like your natural hair. She arrives professionally colored and styled, and you may want to give her a light touch-up after unboxing if the style shifts during shipping.\n\nAll sales are final.",
-  "lace": "13*4",
+  "description": "Optional Add-On: Layering & Haircut — $65\n\nMade with 100% EuropeanRemy human hair, this one-of-a-kind wig features a Level 8 beige-blonde balayage. A soft brunette root blends into a light brown base with fine sandy blonde highlights throughout. Brighter, creamy blonde pieces frame the face, giving her a neutral bronde finish with a touch of warmth. She’s styled sleek and straight with a center part.\n\nAll photos are taken in natural lighting.\n\nYou can care for and style her just like your natural hair. She arrives professionally colored and styled, and you may want to give her a light touch-up after unboxing if the style shifts during shipping.\n\nAll sales are final.",
+  "lace": "13*4 swiss diamond lace ",
   "length": "26",
   "density": "200",
-  "capSize": "21.7",
+  "capSize": "21.5",
   "features": [
-    "Ajustable Drawstring",
+    "Ajustable Drawstring , adjustable straps ",
     "Glueless/ Wear & GO",
     "HD Lace ( Diamond Lace ",
     "Bleached Knots/ single Knots / natural Hairline ",
     "Added Band/ 3 combs/silicone padding ",
     "Professionally colored by Mia Kelly 17 years experience "
+  ],
+  "images": [
+    {
+      "src": "/images/products/27c283bd7f6ae027c01ca3c3.jpg",
+      "label": "Front"
+    },
+    {
+      "src": "/images/products/2fa916a51f9f260709ea9026.jpg",
+      "label": "Side"
+    },
+    {
+      "src": "/images/products/0194aadc3c726dc1c680afb9.jpg",
+      "label": "Side"
+    },
+    {
+      "src": "/images/products/87f3670abcd1d8fcf6048005.jpg",
+      "label": "Back"
+    },
+    {
+      "src": "/images/products/1fe04ab17300af060bd5bc71.jpg",
+      "label": "Cap"
+    },
+    {
+      "src": "/images/products/0ad69109a9866f3a58337d13.jpg",
+      "label": "Wear & G0"
+    }
   ]
 }
